@@ -860,6 +860,19 @@ a {
   text-decoration: underline;
 }
 
+.registry-data {
+  font-size: 15px !important;
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
+}
+
+.registry-data span {
+  display: inline-block;
+  margin-right: 14px;
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+
 .contact-form {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -974,6 +987,12 @@ a {
   font-size: 14px;
   color: rgba(255, 255, 255, 0.68);
   margin-top: 4px;
+}
+
+.footer-registry {
+  font-size: 13px !important;
+  color: rgba(255, 255, 255, 0.52) !important;
+  font-variant-numeric: tabular-nums;
 }
 
 .footer-links {
