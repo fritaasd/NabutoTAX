@@ -87,12 +87,16 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Contact form submission feedback
+  // Contact form submission via Web3Forms
   const offerForm = document.getElementById('offer-form');
   const formStatus = document.getElementById('form-status');
+  const WEB3FORMS_KEY = '297aaae2-232b-4b5d-9aef-427ea98dcfc8';
 
   if (offerForm && formStatus) {
-    offerForm.addEventListener('submit', (e) => {
+    const submitBtn = offerForm.querySelector('button[type="submit"]');
+    const defaultBtnText = submitBtn ? submitBtn.textContent : 'Wyślij zapytanie o wycenę';
+
+    offerForm.addEventListener('submit', async (e) => {
       e.preventDefault();
 
       const name = document.getElementById('client-name').value.trim();
@@ -105,10 +109,56 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      formStatus.textContent = `Dziękujemy, ${name}. Otrzymaliśmy Twoje zapytanie — odezwiemy się na adres ${email} w ciągu jednego dnia roboczego.`;
-      formStatus.className = 'form-status is-success';
-      formStatus.hidden = false;
-      offerForm.reset();
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Wysyłanie...';
+      }
+      formStatus.hidden = true;
+
+      const payload = {
+        access_key: WEB3FORMS_KEY,
+        subject: `Nowe zapytanie ofertowe (${name}) — Nabuto Księgowość`,
+        from_name: 'Nabuto Księgowość — Formularz WWW',
+        replyto: email,
+        botcheck: offerForm.querySelector('input[name="botcheck"]')?.checked || false,
+        'Imię i nazwisko': name,
+        'Adres e-mail': email,
+        Telefon: document.getElementById('client-phone').value.trim() || 'Nie podano',
+        'Forma prawna': document.getElementById('company-type').value,
+        'Liczba dokumentów / mies.': document.getElementById('docs-count').value,
+        'Wybrany pakiet': document.getElementById('selected-plan').value.trim() || 'Nie wybrano',
+        'Dodatkowe informacje': document.getElementById('client-notes').value.trim() || 'Brak'
+      };
+
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json'
+          },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+
+        if (res.ok && data.success) {
+          formStatus.textContent = `Dziękujemy, ${name}. Otrzymaliśmy Twoje zapytanie — odezwiemy się na adres ${email} w ciągu jednego dnia roboczego.`;
+          formStatus.className = 'form-status is-success';
+          formStatus.hidden = false;
+          offerForm.reset();
+        } else {
+          throw new Error(data.message || 'Błąd wysyłki formularza');
+        }
+      } catch (_err) {
+        formStatus.textContent = 'Nie udało się wysłać formularza. Napisz bezpośrednio na tax@nabuto.pl lub zadzwoń: 791 635 499.';
+        formStatus.className = 'form-status is-error';
+        formStatus.hidden = false;
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = defaultBtnText;
+        }
+      }
     });
   }
 });
