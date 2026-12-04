@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nabuto Księgowość — Cyfrowe biuro rachunkowe | Wrocław i cała Polska</title>
+  <meta name="description" content="Nabuto Księgowość — nowoczesne biuro rachunkowe we Wrocławiu (ul. Skrzydlata 6/4). Pełna obsługa KSeF, Panel Klienta i 100% cyfrowa wymiana dokumentów dla JDG oraz spółek." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="nabuto-sygnet.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Nabuto Księgowość — strona główna">
+        <img src="nabutotax_logo.jpg.jpeg" alt="Nabuto Księgowość" class="brand-logo" />
+      </a>
+
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="#jak-dzialamy">Jak działamy</a>
+        <a href="#ksef-panel">KSeF i Panel</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#ksef-panel" class="btn btn-outline btn-sm">Panel Klienta</a>
+        <a href="#kontakt" class="btn btn-primary btn-sm">Wyceń księgowość</a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Otwórz menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Nawigacja mobilna">
+        <a href="#jak-dzialamy">Jak działamy</a>
+        <a href="#ksef-panel">KSeF i Panel</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#kontakt">Kontakt</a>
+        <div class="mobile-menu-actions">
+          <a href="#ksef-panel" class="btn btn-outline">Panel Klienta</a>
+          <a href="#kontakt" class="btn btn-primary">Wyceń księgowość</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Księgowość bez segregatorów. KSeF i dokumenty w jednym panelu.</h1>
+          <p class="hero-lead">
+            Prowadzimy księgowość jednoosobowych firm i spółek z o.o. Działamy w 100% cyfrowo — faktury pobieramy bezpośrednio z KSeF, a pozostałe dokumenty przekazujesz przez Panel Klienta. Bez papieru, bez dojazdów.
+          </p>
+          <div class="hero-cta">
+            <a href="#kontakt" class="btn btn-primary">Zapytaj o ofertę</a>
+            <a href="#cennik" class="btn btn-outline">Zobacz cennik</a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">Siedziba biura</span>
+              <span class="meta-value">Wrocław, ul. Skrzydlata 6/4</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Obieg dokumentów</span>
+              <span class="meta-value">Wyłącznie online (KSeF + Panel)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- INTERAKTYWNY PODGLĄD PANELU KLIENTA -->
+        <div class="panel-preview" aria-label="Podgląd Panelu Klienta Nabuto">
+          <div class="panel-topbar">
+            <div class="panel-brand">
+              <img src="nabuto-sygnet.png" alt="" class="panel-sygnet" />
+              <span>Nabuto Panel Klienta</span>
+            </div>
+            <span class="panel-company">Twoja Firma Sp. z o.o.</span>
+          </div>
+
+          <div class="panel-tabs" role="tablist" aria-label="Widoki panelu klienta">
+            <button type="button" class="panel-tab is-active" role="tab" aria-selected="true" data-tab="podatki">Podatki i ZUS</button>
+            <button type="button" class="panel-tab" role="tab" aria-selected="false" data-tab="ksef">Faktury KSeF</button>
+            <button type="button" class="panel-tab" role="tab" aria-selected="false" data-tab="wrzutnia">Wyślij dokument</button>
+          </div>
+
+          <div class="panel-body">
+            <!-- TAB 1: PODATKI -->
+            <div class="panel-pane is-active" data-pane="podatki">
+              <div class="panel-summary-row">
+                <div>
+                  <span class="pane-caption">Bieżący okres rozliczeniowy</span>
+                  <strong class="pane-period">Listopad 2026 — zamknięcie w toku</strong>
+                </div>
+                <span class="status-pill status-ok">KSeF zsynchronizowany</span>
+              </div>
+
+              <div class="tax-list">
+                <div class="tax-row">
+                  <div>
+                    <strong>ZUS (składki bieżące)</strong>
+                    <span>Termin płatności: 15.12.2026</span>
+                  </div>
+                  <div class="tax-amount">
+                    <strong>1 948,20 zł</strong>
+                    <span class="tax-state">Gotowy przelew</span>
+                  </div>
+                </div>
+                <div class="tax-row">
+                  <div>
+                    <strong>VAT-7 (JPK_V7M)</strong>
+                    <span>Termin płatności: 25.12.2026</span>
+                  </div>
+                  <div class="tax-amount">
+                    <strong>4 310,00 zł</strong>
+                    <span class="tax-state">Zweryfikowano</span>
+                  </div>
+                </div>
+                <div class="tax-row">
+                  <div>
+                    <strong>Zaliczka CIT / PIT</strong>
+                    <span>Termin płatności: 20.12.2026</span>
+                  </div>
+                  <div class="tax-amount">
+                    <strong>2 680,00 zł</strong>
+                    <span class="tax-state">Do akceptacji</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 2: KSEF -->
+            <div class="panel-pane" data-pane="ksef" hidden>
+              <div class="panel-summary-row">
+                <div>
+                  <span class="pane-caption">Automatyczny pobór z KSeF</span>
+                  <strong class="pane-period">28 faktur pobranych w tym miesiącu</strong>
+                </div>
+                <span class="status-pill status-ok">Token aktywny</span>
+              </div>
+
+              <div class="ksef-list">
+                <div class="ksef-row">
+                  <div>
+                    <strong>FV/2026/11/0482</strong>
+                    <span>Oprogramowanie chmurowe Sp. z o.o.</span>
+                  </div>
+                  <div class="ksef-meta">
+                    <strong>1 230,00 zł</strong>
+                    <span class="ksef-tag">Zaksięgowana</span>
+                  </div>
+                </div>
+                <div class="ksef-row">
+                  <div>
+                    <strong>2026/11/991</strong>
+                    <span>Usługi prawne Kancelaria Wrocław</span>
+                  </div>
+                  <div class="ksef-meta">
+                    <strong>3 075,00 zł</strong>
+                    <span class="ksef-tag">Zaksięgowana</span>
+                  </div>
+                </div>
+                <div class="ksef-row">
+                  <div>
+                    <strong>FS-11/2026/14</strong>
+                    <span>Najem przestrzeni biurowej</span>
+                  </div>
+                  <div class="ksef-meta">
+                    <strong>2 460,00 zł</strong>
+                    <span class="ksef-tag is-pending">W weryfikacji</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 3: WRZUTNIA -->
+            <div class="panel-pane" data-pane="wrzutnia" hidden>
+              <div class="upload-box" id="demo-upload-box">
+                <div class="upload-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 16V4m0 0l-4 4m4-4l4 4" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <strong>Przeciągnij plik PDF, JPG lub wyciąg MT940</strong>
+                <span>Paragony z NIP, umowy, rachunki zagraniczne</span>
+                <button type="button" class="btn btn-outline btn-sm" id="demo-upload-btn">Symuluj dodanie dokumentu</button>
+                <p class="upload-feedback" id="demo-upload-feedback" hidden>Dodano: Wyciag_bankowy_listopad.pdf — przekazano do księgowej.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JAK DZIAŁAMY (SEKWENCJA 1-2-3) -->
+    <section class="section section-alt" id="jak-dzialamy">
+      <div class="container">
+        <div class="section-header">
+          <h2>Jak wygląda współpraca miesiąc po miesiącu</h2>
+          <p>Uprościliśmy obieg dokumentów do trzech stałych kroków. Nie zbierasz faktur w teczce i nie tracisz czasu na wizyty w biurze.</p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="step-num">1</span>
+            <h3>Faktury z KSeF trafiają do nas same</h3>
+            <p>Nadajesz nam uprawnienia w Krajowym Systemie e-Faktur. Każda Twoja faktura sprzedażowa i kosztowa z KSeF jest pobierana i księgowana automatycznie.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">2</span>
+            <h3>Inne dokumenty wrzucasz do panelu</h3>
+            <p>Wyciągi bankowe, faktury zagraniczne spoza KSeF, umowy czy dokumenty kadrowe wgrywasz do Panelu Klienta z komputera lub telefonu w kilkanaście sekund.</p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">3</span>
+            <h3>Rozliczenia i przelewy masz pod ręką</h3>
+            <p>W panelu widzisz na bieżąco kwoty podatków, składek ZUS oraz wynik finansowy firmy. Dostajesz gotowe dane do przelewów i powiadomienia przed terminem.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- BURGUNDOWA SEKCJA: TYLKO CYFROWO + KSEF -->
+    <section class="section section-burgundy" id="ksef-panel">
+      <div class="container burgundy-grid">
+        <div class="burgundy-lead">
+          <h2>Dlaczego pracujemy wyłącznie cyfrowo</h2>
+          <p>
+            Nie przyjmujemy papierowych segregatorów. Dzięki temu dokumenty nie giną, nie czekają do końca miesiąca na przepisanie, a Ty wiesz, ile zapłacisz podatku zanim nadejdzie dwudziesty dzień miesiąca.
+          </p>
+          <p>
+            Nasze biuro mieści się przy ul. Skrzydlatej 6/4 we Wrocławiu, ale 99% spraw załatwiamy online — przez Panel Klienta, wideorozmowę lub telefon.
+          </p>
+          <div class="burgundy-highlights">
+            <div>
+              <strong>Zero papieru</strong>
+              <span>Pełne archiwum cyfrowe dostępne 24/7 z każdego miejsca</span>
+            </div>
+            <div>
+              <strong>Stały opiekun</strong>
+              <span>Kontaktujesz się z konkretną księgową, nie z infolinią</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="capabilities-box">
+          <h3>Co dostajesz w Panelu Klienta i obsłudze KSeF</h3>
+          <ul class="capabilities-list">
+            <li>
+              <strong>Pełna integracja z KSeF</strong>
+              <span>Automatyczne pobieranie faktur kosztowych i sprzedażowych, weryfikacja poprawności i eliminacja ręcznego przepisywania.</span>
+            </li>
+            <li>
+              <strong>Bieżący podgląd podatków i wyniku</strong>
+              <span>Widzisz szacowany VAT, PIT lub CIT oraz ZUS w trakcie miesiąca, a nie w przeddzień terminu płatności.</span>
+            </li>
+            <li>
+              <strong>Bezpieczna wymiana dokumentów</strong>
+              <span>Szyfrowany panel zamiast rozproszonych załączników w e-mailach. Każdy dokument ma status: wgrany, w weryfikacji, zaksięgowany.</span>
+            </li>
+            <li>
+              <strong>Kadry i płace online</strong>
+              <span>E-teczki pracownicze, listy płac, paski wynagrodzeń i deklaracje ZUS w tym samym miejscu.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CENNIK -->
+    <section class="section" id="cennik">
+      <div class="container">
+        <div class="pricing-top">
+          <div class="section-header">
+            <h2>Przejrzysty cennik bez ukrytych dopłat</h2>
+            <p>Wszystkie pakiety obejmują dostęp do Panelu Klienta, obsługę KSeF oraz wysyłkę deklaracji JPK i ZUS. Ceny netto miesięcznie.</p>
+          </div>
+
+          <div class="pricing-switch" role="group" aria-label="Wybierz formę prawną">
+            <button type="button" class="switch-btn is-active" data-plan-type="jdg">JDG (KPiR / Ryczałt)</button>
+            <button type="button" class="switch-btn" data-plan-type="spolka">Spółka z o.o. (Pełna księgowość)</button>
+          </div>
+        </div>
+
+        <!-- PAKIETY JDG -->
+        <div class="pricing-grid" data-plan-group="jdg">
+          <article class="plan-card">
+            <div class="plan-head">
+              <h3>Start</h3>
+              <p>Dla freelancerów i małych JDG bez VAT lub z niewielką liczbą faktur.</p>
+            </div>
+            <div class="plan-price">
+              <span class="amount">249 zł</span>
+              <span class="unit">netto / mies.</span>
+            </div>
+            <ul class="plan-features">
+              <li>Do 15 dokumentów miesięcznie</li>
+              <li>Ryczałt ewidencjonowany lub KPiR</li>
+              <li>Pobieranie faktur z KSeF</li>
+              <li>Dostęp do Panelu Klienta</li>
+              <li>Rozliczenie ZUS właściciela</li>
+            </ul>
+            <a href="#kontakt" class="btn btn-outline plan-cta" data-select-plan="JDG Start (249 zł)">Wybierz pakiet Start</a>
+          </article>
+
+          <article class="plan-card is-featured">
+            <div class="plan-head">
+              <div class="plan-title-row">
+                <h3>Optimum</h3>
+                <span class="plan-badge">Najczęstszy wybór</span>
+              </div>
+              <p>Dla aktywnych firm B2B, e-commerce i usług z VAT oraz transakcjami zagranicznymi.</p>
+            </div>
+            <div class="plan-price">
+              <span class="amount">399 zł</span>
+              <span class="unit">netto / mies.</span>
+            </div>
+            <ul class="plan-features">
+              <li>Do 40 dokumentów miesięcznie</li>
+              <li>KPiR lub Ryczałt + pełna obsługa VAT</li>
+              <li>Rozliczanie VAT-UE i importu usług</li>
+              <li>Automatyczny pobór KSeF + podgląd podatków</li>
+              <li>Wsparcie stałego opiekuna księgowego</li>
+            </ul>
+            <a href="#kontakt" class="btn btn-primary plan-cta" data-select-plan="JDG Optimum (399 zł)">Wybierz pakiet Optimum</a>
+          </article>
+
+          <article class="plan-card">
+            <div class="plan-head">
+              <h3>Biznes</h3>
+              <p>Dla rozwijających się JDG z większą skalą sprzedaży lub pracownikami.</p>
+            </div>
+            <div class="plan-price">
+              <span class="amount">599 zł</span>
+              <span class="unit">netto / mies.</span>
+            </div>
+            <ul class="plan-features">
+              <li>Do 100 dokumentów miesięcznie</li>
+              <li>Pełna obsługa VAT, JPK, transakcji zagranicznych</li>
+              <li>Rozliczenia magazynu i środków trwałych</li>
+              <li>Obsługa 1 pracownika lub zleceniobiorcy w cenie</li>
+              <li>Priorytetowe zamknięcie miesiąca</li>
+            </ul>
+            <a href="#kontakt" class="btn btn-outline plan-cta" data-select-plan="JDG Biznes (599 zł)">Wybierz pakiet Biznes</a>
+          </article>
+        </div>
+
+        <!-- PAKIETY SPÓŁKA Z O.O. -->
+        <div class="pricing-grid" data-plan-group="spolka" hidden>
+          <article class="plan-card">
+            <div class="plan-head">
+              <h3>Spółka Start</h3>
+              <p>Dla młodych spółek z o.o. i spółek holdingowych z małym ruchem dokumentów.</p>
+            </div>
+            <div class="plan-price">
+              <span class="amount">790 zł</span>
+              <span class="unit">netto / mies.</span>
+            </div>
+            <ul class="plan-features">
+              <li>Do 20 dokumentów miesięcznie</li>
+              <li>Pełne księgi rachunkowe (CIT / estoński CIT)</li>
+              <li>Automatyczna synchronizacja KSeF</li>
+              <li>Panel Klienta z wynikiem finansowym</li>
+              <li>Miesięczne zestawienie obrotów i sald</li>
+            </ul>
+            <a href="#kontakt" class="btn btn-outline plan-cta" data-select-plan="Spółka Start (790 zł)">Wybierz Spółka Start</a>
+          </article>
+
+          <article class="plan-card is-featured">
+            <div class="plan-head">
+              <div class="plan-title-row">
+                <h3>Spółka Rozwój</h3>
+                <span class="plan-badge">Najczęstszy wybór</span>
+              </div>
+              <p>Dla operacyjnych spółek z o.o. potrzebujących bieżącej kontroli kosztów i VAT.</p>
+            </div>
+            <div class="plan-price">
+              <span class="amount">1 190 zł</span>
+              <span class="unit">netto / mies.</span>
+            </div>
+            <ul class="plan-features">
+              <li>Do 60 dokumentów miesięcznie</li>
+              <li>Pełna księgowość + CIT + VAT + JPK</li>
+              <li>KSeF i cyfrowa akceptacja dokumentów</li>
+              <li>Rozliczanie delegacji, aut i leasingów</li>
+              <li>Dedykowana księgowa do spraw spółki</li>
+            </ul>
+            <a href="#kontakt" class="btn btn-primary plan-cta" data-select-plan="Spółka Rozwój (1 190 zł)">Wybierz Spółka Rozwój</a>
+          </article>
+
+          <article class="plan-card">
+            <div class="plan-head">
+              <h3>Spółka Skala</h3>
+              <p>Dla spółek o dużym wolumenie dokumentów, z zespołem i rozliczeniami walutowymi.</p>
+            </div>
+            <div class="plan-price">
+              <span class="amount">1 790 zł</span>
+              <span class="unit">netto / mies.</span>
+            </div>
+            <ul class="plan-features">
+              <li>Do 150 dokumentów miesięcznie</li>
+              <li>Pełna księgowość + rozliczenia walutowe</li>
+              <li>Kadry i płace do 3 osób w cenie</li>
+              <li>Raporty zarządcze co miesiąc w panelu</li>
+              <li>Wsparcie przy badaniach i kontrolach</li>
+            </ul>
+            <a href="#kontakt" class="btn btn-outline plan-cta" data-select-plan="Spółka Skala (1 790 zł)">Wybierz Spółka Skala</a>
+          </article>
+        </div>
+
+        <p class="pricing-note">
+          Potrzebujesz indywidualnej wyceny dla większej liczby dokumentów, kadr lub estońskiego CIT? Wypełnij krótki formularz poniżej — przygotujemy ofertę w 24 godziny.
+        </p>
+      </div>
+    </section>
+
+    <!-- KONTAKT I LOKALIZACJA -->
+    <section class="section section-alt" id="kontakt">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Rozpocznij współpracę z Nabuto</h2>
+          <p class="contact-lead">
+            Napisz, jaką formę działalności prowadzisz i ile dokumentów masz w miesiącu. Odezwiemy się z konkretną propozycją i pokażemy, jak przenieść księgowość do naszego panelu bez przestojów.
+          </p>
+
+          <dl class="office-details">
+            <div>
+              <dt>Biuro stacjonarne (po umówieniu)</dt>
+              <dd>ul. Skrzydlata 6/4, 54-129 Wrocław</dd>
+            </div>
+            <div>
+              <dt>Obsługa klientów</dt>
+              <dd>100% online — Wrocław i cała Polska</dd>
+            </div>
+            <div>
+              <dt>Kontakt bezpośredni</dt>
+              <dd>
+                <a href="mailto:kontakt@tax.nabuto.pl">kontakt@tax.nabuto.pl</a><br />
+                <a href="tel:+48791635499">791 635 499</a>
+              </dd>
+            </div>
+            <div>
+              <dt>Godziny pracy</dt>
+              <dd>Poniedziałek – Piątek, 8:30 – 16:30</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="contact-form" id="offer-form" novalidate>
+          <h3>Zapytanie o ofertę</h3>
+
+          <div class="form-row">
+            <label for="company-type">Forma prawna</label>
+            <select id="company-type" name="companyType">
+              <option value="JDG — Ryczałt">Jednoosobowa działalność (Ryczałt)</option>
+              <option value="JDG — KPiR">Jednoosobowa działalność (KPiR)</option>
+              <option value="Spółka z o.o.">Spółka z o.o. (Pełna księgowość)</option>
+              <option value="Dopiero zakładam firmę">Dopiero zakładam firmę</option>
+            </select>
+          </div>
+
+          <div class="form-row-split">
+            <div class="form-row">
+              <label for="docs-count">Dokumenty / mies.</label>
+              <select id="docs-count" name="docsCount">
+                <option value="Do 15">Do 15 dokumentów</option>
+                <option value="16–40" selected>16 – 40 dokumentów</option>
+                <option value="41–100">41 – 100 dokumentów</option>
+                <option value="Powyżej 100">Powyżej 100 dokumentów</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="selected-plan">Wybrany pakiet (opcjonalnie)</label>
+              <input type="text" id="selected-plan" name="selectedPlan" placeholder="np. JDG Optimum" />
+            </div>
+          </div>
+
+          <div class="form-row-split">
+            <div class="form-row">
+              <label for="client-name">Imię i nazwisko</label>
+              <input type="text" id="client-name" name="clientName" required placeholder="Jan Kowalski" />
+            </div>
+
+            <div class="form-row">
+              <label for="client-email">Adres e-mail</label>
+              <input type="email" id="client-email" name="clientEmail" required placeholder="jan@firma.pl" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="client-phone">Telefon (opcjonalnie)</label>
+            <input type="tel" id="client-phone" name="clientPhone" placeholder="+48 600 000 000" />
+          </div>
+
+          <div class="form-row">
+            <label for="client-notes">Dodatkowe informacje</label>
+            <textarea id="client-notes" name="clientNotes" rows="3" placeholder="Czy jesteś płatnikiem VAT, czy zatrudniasz pracowników, od kiedy chcesz zacząć?"></textarea>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn btn-primary">Wyślij zapytanie o wycenę</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="nabuto-sygnet.png" alt="" class="footer-sygnet" />
+        <div>
+          <strong>Nabuto Księgowość</strong>
+          <p>Cyfrowe biuro rachunkowe — ul. Skrzydlata 6/4, Wrocław</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#jak-dzialamy">Jak działamy</a>
+        <a href="#ksef-panel">KSeF i Panel</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#top">Do góry</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
